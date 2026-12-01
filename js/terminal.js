@@ -47,42 +47,48 @@
 <span class="muted">tip: ↑/↓ for history, tab to autocomplete. there may be secrets.</span>`),
 
     whoami: () => print(`<b>Lok Sainadh Kesana</b>, Software Engineer.
-MS Information Systems @ Northeastern (GPA 3.78), graduating Dec 2026, based in Boston, MA.
-<span class="muted">open to full-time Software Engineer · Data Engineer · Web Developer roles.</span>`),
+MS Information Systems @ Northeastern (GPA 3.8), graduating Dec 2026, based in Boston, MA.
+<span class="muted">open to full-time Software Engineering roles in backend, distributed systems and full-stack development.</span>`),
 
-    about: () => print(`I like building things end to end: the database schema, the API, the UI and the deploy.
-16 months shipping production web software at Power Mech, and since then full-stack
-apps (Next.js + Claude API) and data pipelines (Airflow → MySQL star schema) at Northeastern.
-I also have a design background, so the things I build tend to be pleasant to use.`),
+    about: () => print(`I build Java and Python services, event-driven systems, and full-stack AI products.
+2+ years of production experience at Swiggy, from service design to deployment and monitoring.
+Now pursuing MS Information Systems at Northeastern, with projects in Next.js and grounded AI.
+I also have a design background, so I care about how the things I build feel to use.`),
 
     experience: () => print(
-`<span class="ok">Software Engineer (Level 1)</span> · Power Mech Projects Limited · Aug 2023 – Dec 2024
-  + careers product handling ~500+ applications / month (PHP, JS, jQuery)
-  + responsive UIs, form validation, 3 file formats, SMTP delivery to HR
-  + staging tests, plugin maintenance, SEO and image optimization
-<span class="ok">Data Analyst Intern</span> · SR Constructions · May 2022 – Aug 2022
-  + ~50+ customer inquiries / week turned into decision-ready summaries`),
+`<span class="ok">Software Development Engineer</span> · Swiggy · Jan 2023 – Dec 2024
+  + Java/Python services and Kafka pipelines · 300K+ daily events · 99.8% uptime
+  + test coverage 52% → 87% · production defects reduced by 30%
+  + database and cache optimization · API response times reduced by 45%
+  + AWS · Docker · Kubernetes · Terraform · 80+ weekly releases
+<span class="ok">Software Development Intern</span> · Swiggy · Jun 2022 – Aug 2022
+  + Java/Python REST APIs · JUnit/Mockito · AWS EC2/S3 · Docker
+  + code reviews and TDD · integration errors reduced by 30%`),
 
     projects: () => print(
 `<span class="ok">Pipeline</span>: AI job application tracker  [${link(LINKS.demo, "live")}] [${link("https://github.com/loksainadh123/Job_portfolio", "code")}]
-  Next.js · TypeScript · Prisma · SQLite · Claude API · dnd-kit
-<span class="ok">Stock Market ETL &amp; Forecasting</span>
-  Airflow · AWS S3 · MySQL star schema · 42,000+ rows · 7 DQ checks · 0 dupes
-<span class="ok">SupplyMind AI</span>: RAG assistant over supply-chain docs
-<span class="ok">NYPD Arrest Analysis</span>: 168,825 records · SQL · Python · Tableau
-<span class="muted">scroll up to ↑ #work to play with live demos.</span>`),
+  Next.js · TypeScript · Node.js · Prisma · SQLite · Claude API · dnd-kit
+<span class="ok">SupplyMind AI</span>: RAG procurement assistant [${link("https://github.com/loksainadh123/supplymind-ai", "code")}]
+  Python · FastAPI · Claude API · RAG · REST APIs
+  Grounded answers over procurement records, supplier audits and contracts, with citations.
+<span class="muted">Explore #work for interactive project walkthroughs.</span>`),
 
     skills: () => print(
 `{
-  "languages": ["Java", "Python", "JavaScript", "TypeScript", "SQL", "PHP", "HTML", "CSS"],
-  "web":       ["React", "Next.js", "Node.js", "FastAPI", "Prisma", "REST APIs"],
-  "data":      ["MySQL", "SQLite", "MongoDB", "pandas", "NumPy", "scikit-learn", "ETL"],
-  "tools":     ["Git", "Docker", "AWS S3", "Apache Airflow", "Claude API", "Streamlit"]
+  "languages": ["Java", "Python", "TypeScript", "JavaScript", "C#", "C++", "Ruby", "SQL", "Shell Script"],
+  "familiar":  ["Go"],
+  "systems":   ["Microservices", "Kafka", "REST APIs", "FastAPI", "System Design"],
+  "cloud":     ["EC2", "S3", "Lambda", "ECS", "DynamoDB", "SQS", "Step Functions"],
+  "data":      ["PostgreSQL", "Oracle", "MySQL", "Redis", "Data Modeling", "Query Optimization"],
+  "quality":   ["JUnit", "Mockito", "pytest", "Selenium", "TDD", "Code Reviews"],
+  "delivery":  ["Docker", "Kubernetes", "Terraform", "Jenkins", "GitHub Actions", "Git"],
+  "ai":        ["Claude API", "Gemini API", "LangChain", "RAG"],
+  "monitoring": ["Prometheus", "Grafana"]
 }`),
 
     education: () => print(
-`MS Information Systems · Northeastern University · Boston · Jan 2025 – Dec 2026 · GPA 3.78
-B.Tech Electronics &amp; Computer Engineering · Mahindra University · Hyderabad · 2020 – 2024`),
+`MS Information Systems · Northeastern University · Boston · Jan 2025 – Dec 2026 · GPA 3.8
+B.Tech Electronics &amp; Computer Engineering · Mahindra University · 2019 – 2023 · CGPA 3.5 / 4.0`),
 
     contact: () => print(
 `email     ${link(LINKS.email, "kesanaloksainadh@gmail.com")}

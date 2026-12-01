@@ -1,4 +1,4 @@
-/* Project demos: draggable Kanban (Pipeline) + animated Airflow DAG (Stock ETL) */
+/* Project demos: draggable Kanban (Pipeline) + animated retrieval workflow (SupplyMind AI) */
 (() => {
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const wait = (ms) => new Promise((r) => setTimeout(r, reduced ? 0 : ms));
@@ -74,7 +74,7 @@
         return;
       }
       busy = true;
-      gen.textContent = "◐ calling claude api…";
+      gen.textContent = "◐ previewing application kit…";
       for (const k of kit) { await wait(520); k.classList.add("is-on"); }
       gen.textContent = "✓ kit ready · 4 files";
       busy = false;
@@ -93,13 +93,13 @@
     const btn = document.querySelector(".dag__run");
     const NS = "http://www.w3.org/2000/svg";
     const MSG = [
-      "extracting: alpha_vantage (live) + s3_history (172 symbols)",
-      "extract ok · merging sources",
-      "running 7 data-quality checks… <b>7/7 passed</b>",
-      "transform · idempotent upserts · <b>0 duplicates</b>",
-      "loading star schema: 1 fact · 2 dims · 1 view",
-      "fitting time-series forecast…",
-      "dashboard refreshed · <b>42,000+ rows</b> served",
+      "input · procurement question + document collection",
+      "FastAPI · receiving the query",
+      "retrieval · finding relevant passages",
+      "context · assembling supporting source material",
+      "Claude API · grounding the response in retrieved context",
+      "output · structuring the answer and citations",
+      "frontend · presenting the source-cited answer",
     ];
     let running = false;
 
@@ -144,7 +144,7 @@
         if (next.length) await Promise.all(next.map(flow));
       }
       state.textContent = "success"; state.className = "dag__state mono is-success";
-      log.innerHTML = `<span class="dim">$</span> <b>✔ dag run succeeded</b> · 7 tasks · 0 failures · 0 duplicate rows`;
+      log.innerHTML = `<span class="dim">$</span> <b>✔ walkthrough complete</b> · question → retrieval → cited answer`;
       btn && (btn.disabled = false, btn.textContent = "↻ Run it again");
       running = false;
     }

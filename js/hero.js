@@ -132,10 +132,10 @@
   const LINES = [
     ['<span class="lg-tag">[boot]</span>     loading lok.profile…'],
     ['<span class="lg-tag">[extract]</span>  B.Tech ECE · MS Info Systems <span class="lg-ok">✓</span>'],
-    ['<span class="lg-tag">[extract]</span>  16 months as a software engineer <span class="lg-ok">✓</span>'],
-    ['<span class="lg-tag">[validate]</span> GPA 3.78 / 4.0 <span class="lg-ok">✓</span>'],
+    ['<span class="lg-tag">[extract]</span>  2+ years of production experience <span class="lg-ok">✓</span>'],
+    ['<span class="lg-tag">[validate]</span> GPA 3.8 / 4.0 <span class="lg-ok">✓</span>'],
     ['<span class="lg-tag">[transform]</span> requirements → shipped code <span class="lg-ok">✓</span>'],
-    ['<span class="lg-tag">[load]</span>     stack: java · python · ts · sql <span class="lg-ok">✓</span>'],
+    ['<span class="lg-tag">[load]</span>     stack: java · python · kafka · aws <span class="lg-ok">✓</span>'],
     ['<span class="lg-tag">[serve]</span>    status: <span class="lg-hi">open to full-time roles</span>'],
     ['<span class="lg-ok">✔ run succeeded</span> <span class="lg-tag">· next: your team</span>'],
   ];
