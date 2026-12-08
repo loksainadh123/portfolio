@@ -1,6 +1,6 @@
 # Lok Sainadh Kesana — Portfolio
 
-Personal portfolio for full-time **Software Developer Engineer** roles.
+Personal portfolio for full-time **Software Development Engineer** roles.
 
 Hand-built with plain **HTML, CSS and vanilla JavaScript**: no frameworks, no build step, no dependencies.
 
