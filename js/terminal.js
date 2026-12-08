@@ -46,9 +46,9 @@
   ls · cat &lt;file&gt; · history · clear
 <span class="muted">tip: ↑/↓ for history, tab to autocomplete. there may be secrets.</span>`),
 
-    whoami: () => print(`<b>Lok Sainadh Kesana</b>, Software Engineer.
+    whoami: () => print(`<b>Lok Sainadh Kesana</b>, Software Developer Engineer.
 MS Information Systems @ Northeastern (GPA 3.8), graduating Dec 2026, based in Boston, MA.
-<span class="muted">open to full-time Software Engineering roles in backend, distributed systems and full-stack development.</span>`),
+<span class="muted">open to full-time Software Developer Engineer roles in backend, distributed systems and full-stack development.</span>`),
 
     about: () => print(`I build Java and Python services, event-driven systems, and full-stack AI products.
 2+ years of production experience at Swiggy, from service design to deployment and monitoring.
@@ -56,7 +56,7 @@ Now pursuing MS Information Systems at Northeastern, with projects in Next.js an
 I also have a design background, so I care about how the things I build feel to use.`),
 
     experience: () => print(
-`<span class="ok">Software Development Engineer</span> · Swiggy · Jan 2023 – Dec 2024
+`<span class="ok">Software Developer Engineer</span> · Swiggy · Jan 2023 – Dec 2024
   + Java/Python services and Kafka pipelines · 300K+ daily events · 99.8% uptime
   + test coverage 52% → 87% · production defects reduced by 30%
   + database and cache optimization · API response times reduced by 45%
@@ -71,7 +71,11 @@ I also have a design background, so I care about how the things I build feel to 
 <span class="ok">SupplyMind AI</span>: RAG procurement assistant [${link("https://github.com/loksainadh123/supplymind-ai", "code")}]
   Python · FastAPI · Claude API · RAG · REST APIs
   Grounded answers over procurement records, supplier audits and contracts, with citations.
-<span class="muted">Explore #work for interactive project walkthroughs.</span>`),
+<span class="ok">Memlock</span>: privacy-first iOS baby photo journal [${link("https://github.com/loksainadh123/Memlock", "code")}]
+  Swift · SwiftUI · SwiftData · AVFoundation · WidgetKit · iOS 18+
+  Daily photos, age-aware timeline, monthly recaps and on-device time-lapse videos.
+  Runs on my iPhone · not on the App Store yet · next: private iCloud sync, then TestFlight.
+<span class="muted">Explore #work for interactive project walkthroughs and app screenshots.</span>`),
 
     skills: () => print(
 `{

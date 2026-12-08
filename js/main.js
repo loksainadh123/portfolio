@@ -68,6 +68,18 @@
   addEventListener("resize", checkNav);
   checkNav();
 
+  /* ---------- Memlock screenshot gallery ---------- */
+  const gallery = document.querySelector(".memlock-gallery__track");
+  document.querySelectorAll("[data-gallery-direction]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (!gallery) return;
+      gallery.scrollBy({
+        left: Number(button.dataset.galleryDirection) * (gallery.clientWidth - 36),
+        behavior: reduced ? "instant" : "smooth",
+      });
+    });
+  });
+
   /* ---------- hello, fellow developer ---------- */
   console.log(
     "%c👾 hey, you opened devtools.%c\nThis site is hand-written HTML/CSS/JS, no frameworks.\nLet's talk → kesanaloksainadh@gmail.com",
